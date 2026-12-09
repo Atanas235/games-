@@ -22,11 +22,11 @@ genres = [
 
 # Използваме URL адреси на снимки, за да работи директно в уеб/GitHub
 images = [
-    "https://images.unsplash.com/photo-1607513746994-51f730a44832",
-    "https://images.unsplash.com/photo-1511512578047-dfb367046420",
-    "https://images.unsplash.com/photo-1589241062272-c0a000071dfa",
-    "https://images.unsplash.com/photo-1538481199705-c710c4e965fc",
-    "https://images.unsplash.com/photo-1542751371-adc38448a05e"
+    "https://tse4.mm.bing.net/th/id/OIF.qR1OPTa6ftvAtAaSUxv3HQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+  " https://tse2.mm.bing.net/th/id/OIP._sNaKU8HyHsdmZO7YRGgHQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+  " https://footballbrosio.io/data/image/game/Fortnite.png,
+    "https://th.bing.com/th?id=OIF.vd6IUio%2fJOGqSi1DqRswNw&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "https://tse1.mm.bing.net/th/id/OIF.Wr10ZiLYB641JZcYU4IwWg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
 ]
 
 st.divider()
