@@ -3,13 +3,14 @@ import streamlit as st
 # Задача 1: Заглавие на приложението
 st.title("🎮 Моята колекция от игри")
 
-# Начални данни с добавени Fortnite и GTA VI, както и директни интернет линкове (URL) за снимките
+# Начални данни с добавени Fortnite, GTA VI и Valorant, както и директни интернет линкове (URL) за снимките
 games = [
     "Minecraft",
     "FIFA",
     "Fortnite",
     "The Sims 4",
-    "GTA VI"
+    "GTA VI",
+    "Valorant"
 ]
 
 genres = [
@@ -17,6 +18,7 @@ genres = [
     "Спортна",
     "Екшън",
     "Симулация",
+    "Екшън",
     "Екшън"
 ]
 
@@ -26,7 +28,8 @@ images = [
     "https://tse2.mm.bing.net/th/id/OIP._sNaKU8HyHsdmZO7YRGgHQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "https://footballbrosio.io/data/image/game/Fortnite.png",
     "https://th.bing.com/th?id=OIF.vd6IUio%2fJOGqSi1DqRswNw&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-    "https://tse1.mm.bing.net/th/id/OIF.Wr10ZiLYB641JZcYU4IwWg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    "https://tse1.mm.bing.net/th/id/OIF.Wr10ZiLYB641JZcYU4IwWg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "https://th.bing.com/th?id=OIF.S7vDAuIWFscWs%2f%2bzrLgXEw&r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
 ]
 
 st.divider()
