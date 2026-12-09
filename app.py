@@ -23,8 +23,8 @@ genres = [
 # Използваме URL адреси на снимки, за да работи директно в уеб/GitHub
 images = [
     "https://tse4.mm.bing.net/th/id/OIF.qR1OPTa6ftvAtAaSUxv3HQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-  " https://tse2.mm.bing.net/th/id/OIP._sNaKU8HyHsdmZO7YRGgHQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-  " https://footballbrosio.io/data/image/game/Fortnite.png,
+    "https://tse2.mm.bing.net/th/id/OIP._sNaKU8HyHsdmZO7YRGgHQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "https://footballbrosio.io/data/image/game/Fortnite.png",
     "https://th.bing.com/th?id=OIF.vd6IUio%2fJOGqSi1DqRswNw&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     "https://tse1.mm.bing.net/th/id/OIF.Wr10ZiLYB641JZcYU4IwWg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
 ]
