@@ -1,0 +1,81 @@
+import streamlit as st
+
+# Задача 1: Заглавие на приложението
+st.title("🎮 Моята колекция от игри")
+
+# Начални данни с добавени Fortnite и GTA VI, както и директни интернет линкове (URL) за снимките
+games = [
+    "Minecraft",
+    "FIFA",
+    "Fortnite",
+    "The Sims 4",
+    "GTA VI"
+]
+
+genres = [
+    "Приключенска",
+    "Спортна",
+    "Екшън",
+    "Симулация",
+    "Екшън"
+]
+
+# Използваме URL адреси на снимки, за да работи директно в уеб/GitHub
+images = [
+    "https://images.unsplash.com/photo-1607513746994-51f730a44832",
+    "https://images.unsplash.com/photo-1511512578047-dfb367046420",
+    "https://images.unsplash.com/photo-1589241062272-c0a000071dfa",
+    "https://images.unsplash.com/photo-1538481199705-c710c4e965fc",
+    "https://images.unsplash.com/photo-1542751371-adc38448a05e"
+]
+
+st.divider()
+
+# Задача 2: Извеждане на всички игри от масива чрез цикъл for
+st.header("Списък с всички игри:")
+for i in range(len(games)):
+    st.subheader(games[i])
+    st.write("Жанр:", genres[i])
+    st.image(images[i], width=300)
+    st.divider()
+
+# Задача 3: Поле за въвеждане на име на игра и бутон „Провери“
+st.header("Търсене на игра в колекцията")
+user_game = st.text_input("Въведете име на игра:")
+
+if st.button("Провери"):
+    # Проверяваме дали въведената игра съществува в масива (без значение от малки/главни букви)
+    found = False
+    for g in games:
+        if g.lower() == user_game.strip().lower():
+            found = True
+            break
+            
+    if found:
+        st.success("Играта е в колекцията!")
+    else:
+        st.error("Тази игра не е намерена!")
+
+st.divider()
+
+# Задача 4: Падащо меню за избор на жанр и конструкции if-elif-else
+st.header("Филтър по жанр")
+selected_genre = st.selectbox(
+    "Изберете жанр:", 
+    ["Приключенска", "Спортна", "Екшън", "Симулация"]
+)
+
+if selected_genre == "Приключенска":
+    st.info("Обичате приключения!")
+elif selected_genre == "Спортна":
+    st.info("Обичате спортни игри!")
+elif selected_genre == "Екшън":
+    st.info("Обичате динамични игри!")
+elif selected_genre == "Симулация":
+    st.info("Обичате игри, в които създавате свой свят!")
+
+st.divider()
+
+# Задача 5: Извеждане на броя на игрите в колекцията
+total_games = len(games)
+st.write(f"📊 **Общ брой игри в колекцията:** {total_games}")
