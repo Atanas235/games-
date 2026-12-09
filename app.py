@@ -31,13 +31,24 @@ images = [
 
 st.divider()
 
-# Задача 2: Извеждане на всички игри от масива чрез цикъл for
+# Задача 2: Извеждане на игрите една до друга в колони (например по 3 на ред)
 st.header("Списък с всички игри:")
-for i in range(len(games)):
-    st.subheader(games[i])
-    st.write("Жанр:", genres[i])
-    st.image(images[i], width=300)
-    st.divider()
+
+# Определяме колко колони да има на един ред
+cols_per_row = 3
+
+for i in range(0, len(games), cols_per_row):
+    # Създаваме колони за текущия ред
+    cols = st.columns(cols_per_row)
+    
+    for j in range(cols_per_row):
+        index = i + j
+        if index < len(games):
+            with cols[j]:
+                st.subheader(games[index])
+                st.write("Жанр:", genres[index])
+                st.image(images[index], width=200) # Намалихме размера малко, за да се побират добре
+                st.divider()
 
 # Задача 3: Поле за въвеждане на име на игра и бутон „Провери“
 st.header("Търсене на игра в колекцията")
